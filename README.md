@@ -10,4 +10,5 @@ Lancer : Live Server (VS Code), ou `npx serve` à la racine, puis ouvrir `index.
 |---|---|
 | `src/composants/champ-texte.js` | Champ texte, libellé, erreur. |
 | `src/composants/champ-nombre.js` | Champ nombre, bornes, erreur. |
+| `src/composants/champ-surface.js` | Champ surface habitable : saisie, conversion, validation, enregistrement. |
 | `src/api.js` | Appels à l'API (simulés). |
