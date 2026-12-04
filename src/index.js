@@ -1,6 +1,7 @@
 // Formulaire de dépôt d'annonce : construit les champs, enregistre le brouillon, publie l'annonce.
 import { creerChampTexte } from './composants/champ-texte.js';
 import { creerChampNombre } from './composants/champ-nombre.js';
+import { creerChampSurface } from './composants/champ-surface.js';
 import { enregistrerBrouillon, publierAnnonce } from './api.js';
 
 const formulaire = document.getElementById('formulaire-annonce');
@@ -9,6 +10,7 @@ const etat = document.getElementById('etat');
 const champs = {
   titre: creerChampTexte({ nom: 'titre', libelle: 'Titre de l’annonce', obligatoire: true }),
   ville: creerChampTexte({ nom: 'ville', libelle: 'Ville', obligatoire: true }),
+  surface: creerChampSurface({ nom: 'surface', libelle: 'Surface habitable' }),
   pieces: creerChampNombre({ nom: 'pieces', libelle: 'Nombre de pièces', min: 1, max: 30, obligatoire: true }),
   prix: creerChampNombre({ nom: 'prix', libelle: 'Prix (€)', min: 1000, max: 10000000, pas: 1000, obligatoire: true }),
 };
